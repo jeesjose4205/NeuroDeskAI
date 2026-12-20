@@ -1,0 +1,5 @@
+NeuroDesk AI can run offline. Keep it open or in the system tray for reminders.
+
+Install Ollama separately to use local chat. Use AI Assistant > Get Qwen to request a download of approximately 1 GB. Voice Assistant can reuse a cached Faster-Whisper Base model or download about 150 MB with your consent. Install Tesseract for OCR.
+
+Personal data is stored under %LOCALAPPDATA%\NeuroDeskAI and survives uninstallation. Turn off Start with Windows in Settings before uninstalling.

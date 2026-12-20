@@ -1,0 +1,20 @@
+﻿open_app	could you launch Excel|bring up the calculator program|start the Photos application please
+close_app	please exit the music application|terminate the currently running Firefox app|quit the Paint window
+search_files	can you locate the trip receipts in Downloads|find a local file named packing list|look for a document about my taxes on this PC
+search_web	look online for museum opening hours|please search the internet about seed planting|google ideas for weekend walks
+system_status	show whether the processor is busy|check CPU and memory utilization now|give me a system resource report
+battery_status	report how much charge remains|check whether the laptop battery is charging|what is the percentage of the battery right now
+disk_status	show the remaining capacity of the disk|how much free storage is on my drives|is the hard drive close to full
+network_status	show the WiFi connection state|can you check network connectivity|report the IP address of my machine
+set_reminder	schedule a reminder to review the report tonight|remind me to charge my phone in 12 minutes|make a weekly reminder to clean my desk
+list_reminders	show everything on my reminder schedule|which pending reminders are coming up|list all active reminders
+cancel_reminder	delete my reminder to buy coffee|remove the scheduled reminder about Friday|cancel the reminder for tomorrow morning
+snooze_reminder	postpone this alert by twenty minutes|please snooze my reminder briefly|delay reminder 12abcdef for two hours
+take_note	jot down the address for me in a note|write a note about the appointment location|save a quick note that supplies are low
+list_notes	show what is saved in my notes|pull up the notes I made yesterday|can you display my stored notes
+calculate	calculate 15 squared minus 5|divide 144 by 12 for me|work out the sum of 252 and 90
+convert_units	express ten kilometers in miles|convert 2.5 liters to gallons|how many pounds are in two kilograms
+set_timer	start a countdown lasting three minutes|set my cooking timer for 17 minutes|start a 90 second timer
+date_time	tell me the day and date|what is my local time right now|what day is it today
+assistant_help	give me a list of things I can ask|which assistant commands are available|show me the help instructions
+quit_assistant	exit the NeuroDesk app now|please shut down the desktop assistant|close this helper application altogether

@@ -1,0 +1,18 @@
+﻿wake	hey jarvis|hello jarvis|jarvis are you there|wake up jarvis|activate my assistant|jarvis listen to me|start listening please|hello personal assistant
+open_app	can you open my editor|open my coding application|start the brave browser|launch android studio|bring up powershell|please launch my code editor
+window_control	minimize this window|maximize my application|restore the current window|show desktop|minimize all windows|switch to the previous application|display open windows|bring the editor into focus
+browser_control	open a new tab|refresh the page|scroll down|scroll up|close this tab|go forward in browser|go back a page|make this browser fullscreen
+media	pause the video|play my music|next song|previous song|resume playback|mute the video|play the second result|skip this track
+file_operations	copy this file to documents|rename this file|move this file to desktop|create a folder called biology|extract this zip file|compress this file|organize downloads folder|undo organization
+volume	set volume to twenty percent|increase volume|decrease volume|what is the current volume|mute sound|unmute sound|raise the speaker volume|turn down sound
+brightness	increase brightness|decrease brightness|set brightness to 65 percent|lower display brightness|turn up screen brightness|dim my screen|brighten the display|make the screen brighter
+developer	start the backend|start the frontend|run my project|stop the server|check git status|show the current branch|open my final year project|explain this terminal error
+document	read this document|summarize this pdf|read the next page|start reading|go to page five|merge these pdfs|extract text from this image|continue reading
+memory	remember my college name|remember that my name is Jees|what do you remember about me|forget my project location|recall my preferences|save this memory|delete that memory|remember my favourite browser
+settings	enable dark mode|enable light mode|disable animations|enable low ram mode|enable silent mode|disable focus mode|change my settings|turn on private mode
+automation	start coding mode|start study mode|run routine breakfast|run my routine|start my workflow|automate my morning|begin my study routine|launch my coding workflow
+follow_up	run it|read it|open the second one|go back|open it|do that again|the previous one|summarize it
+cancellation	stop speaking|cancel the operation|be quiet|stop listening|cancel task|cancel generation|stop reading|jarvis stop
+confirmation	yes|no|confirm|go ahead|do not proceed|yes please|i approve|i decline
+conversation	what is machine learning|explain artificial intelligence|who are you|tell me a joke|write a short email|explain it in simple terms|give me an example|translate this into malayalam
+screen	explain the selected code|read this screen|what is on my screen|read the selected text|explain this notification|what application is currently open|explain this error|capture the current window

@@ -1,0 +1,13 @@
+PySide6-Essentials>=6.8,<6.11
+psutil>=6
+pywin32>=308
+numpy>=1.26,<3
+scikit-learn>=1.5,<2
+joblib
+Pillow
+qrcode
+pytesseract
+pypdfium2>=5.0,<6
+python-docx
+sounddevice
+faster-whisper>=1.1,<2

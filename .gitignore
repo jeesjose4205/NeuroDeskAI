@@ -1,0 +1,53 @@
+.venv/
+__pycache__/
+.pytest_cache/
+build/
+dist/
+*.spec
+*.log
+.smoke/
+*.pyc
+.preview/
+.runtime312/
+.check312/
+.python312/
+
+# Python environments
+.venv/
+.preview/
+.python312/
+.runtime312/
+.check312/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Build files
+build/
+dist/
+*.exe
+
+# Personal data
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.env
+.env.*
+logs/
+recordings/
+backups/
+
+# Downloaded AI models
+.cache/
+*.bin
+*.onnx
+*.safetensors
+*.gguf
+
+# Temporary files
+tmp*/
+*.tmp
+.idea/
+.vscode/

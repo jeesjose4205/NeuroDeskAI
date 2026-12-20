@@ -1,0 +1,14 @@
+{
+  "Focus session": {
+    "enabled": true,
+    "trigger": "start focus time",
+    "icon": 7,
+    "shortcut": "None",
+    "steps": [
+      "show pending tasks",
+      "wait 2",
+      "notify Choose your next task",
+      "open notepad"
+    ]
+  }
+}

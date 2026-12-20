@@ -1,0 +1,18 @@
+﻿wake	can jarvis hear me|assistant wake up
+open_app	could you bring up my developer editor|run the desktop spotify app
+window_control	switch back to the last program|make the active window larger
+browser_control	reload the active website|move down the webpage
+media	continue the movie|advance to the following song
+file_operations	copy the selected document into my notes|unpack the compressed archive
+volume	reduce the volume to 38 percent|how loud are the speakers
+brightness	reduce brightness to 32 percent|can you dim this display
+developer	what is my git branch|start my registered development project
+document	give me a summary of this document|read another page aloud
+memory	what facts have you saved about me|recall my college name
+settings	switch off the animations|turn on focus mode
+automation	execute the saved automation|begin the focus routine
+follow_up	repeat what you just did|select the third one
+cancellation	stop the reply now|enough please cancel
+confirmation	yes that is correct|no leave it alone
+conversation	explain the difference between trees and graphs|teach me about image recognition
+screen	describe the text visible on my monitor|help me understand the highlighted code

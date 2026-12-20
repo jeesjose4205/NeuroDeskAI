@@ -1,0 +1,13 @@
+﻿{
+  "manifest_version": 3,
+  "name": "NeuroDesk AI · JARVIS video selection",
+  "version": "1.0.0",
+  "description": "Respond only to one-time NeuroDesk AI YouTube result requests.",
+  "host_permissions": ["http://127.0.0.1/*"],
+  "background": {"service_worker": "worker.js"},
+  "content_scripts": [{
+    "matches": ["https://www.youtube.com/results*"],
+    "js": ["results.js"],
+    "run_at": "document_idle"
+  }]
+}

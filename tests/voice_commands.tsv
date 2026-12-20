@@ -1,0 +1,567 @@
+page.0	Show dashboard
+page.0	Return home
+page.1	Open Jarvis
+page.1	Show chat
+page.2	Open voice settings
+page.2	Show Jarvis voice
+page.3	Open file manager
+page.4	Show documents
+page.5	Open system monitor
+page.6	Show my reminders
+page.7	Open automations
+page.8	Open developer tools
+page.9	Show your memory
+page.10	Open utilities
+page.11	Show activity history
+page.12	Open settings
+identity	Who are you?
+identity	What is your name?
+identity	Introduce yourself
+software	What software are you part of?
+greet	Hey Jarvis
+greet	Good morning
+greet	Hello
+thanks	Thank you
+thanks	Thanks Jarvis
+confirmation	Yes
+confirmation	No
+confirmation	Go ahead
+confirmation	Confirm
+repeat	Do that again
+history	Go back
+history	Go forward
+surface	Minimize yourself
+surface	Hide yourself
+surface	Show yourself
+surface	Open the main window
+surface	Show the floating assistant
+surface	Hide the floating assistant
+mode	Go to sleep
+mode	Enter standby mode
+mode	Enable silent mode
+mode	Enable low RAM mode
+mode	Disable animations
+mode	Enable dark mode
+mode	Enable light mode
+mode	Enable focus mode
+mode	Enter deep sleep
+mode	Mute microphone
+system	Check battery percentage
+system	Check RAM
+system	Available RAM
+system	What is my CPU usage?
+system	Check my system performance
+system	What is my memory usage?
+system	Show disk usage
+system	Check storage
+time	What is the time?
+time	Date and time
+calculate	Calculate 2 + 7
+calculate	Convert 5 km to m
+pause	Pause
+pause	Continue reading
+pause	Resume
+pause	Wait
+cancel	Stop
+cancel	Cancel
+cancel	Enough
+cancel	Jarvis stop
+cancel	Be quiet
+cancel	Stop reading
+cancel	Stop generation
+routine	Start coding mode
+routine	Start study mode
+routine	Run routine Morning Routine
+memory.save	Remember that my name is Jees
+memory.save	Remember my favourite browser is Brave
+memory.save	Remember that my final year project is VisionPath AI
+memory.read	What do you remember about me?
+memory.read	What is my project name?
+memory.read	Where is my final year project?
+memory.delete	Forget my project location
+memory.delete	Delete that memory
+task	Remind me to study at 7 PM
+task	Remind me tomorrow at 9 AM to submit my assignment
+task	Mark my assignment as completed
+task	Show my pending tasks
+task	Read my latest note
+task	Create a new note
+task	What should I do today?
+task	Snooze for 10 minutes
+task	Note submit the report
+timer	Start a five-minute timer
+timer	Stop the timer
+timer	Start a stopwatch
+timer	How much time is remaining?
+timer	Reset stopwatch
+volume.read	What is the current volume?
+volume.set	Increase volume
+volume.set	Decrease volume
+volume.set	Set volume to 40 percent
+volume.set	Mute sound
+volume.set	Unmute sound
+volume.set	Reduce volume to 30 percent
+brightness	Increase brightness
+brightness	Decrease brightness
+brightness	Set brightness to 50 percent
+power	Lock my laptop
+power	Put my laptop to sleep
+power	Restart my laptop
+power	Shutdown my laptop
+window.manage	Minimize this window
+window.manage	Maximize this window
+window.manage	Restore this window
+window.close	Close this application
+window.close	Close it
+browser.control	Open a new tab
+browser.control	Browser back
+browser.control	Refresh the page
+browser.control	Scroll down
+browser.control	Scroll up
+browser.control	Enter fullscreen
+browser.control	Mute video
+browser.close	Close this tab
+browser.close	Close YouTube
+media	Play
+media	Next song
+media	Previous song
+media	Pause the video
+media	Play the next video
+media	Show desktop
+media	Minimize all windows
+media	Switch to the previous application
+video.result	Play the first one
+video.result	Play the second result
+web.site	Open YouTube
+web.site	Open GitHub
+web.site	Open Gmail
+web.site	Open Google
+web.search	Search Google for AI internships
+web.search	Search YouTube for Malayalam songs
+web.search	Search GitHub for Qt
+web.search	Search for Python tutorials
+project.stop	Stop the server
+project.run	Run it
+project.run	Run my project
+project.run	Start the backend
+project.run	Start the frontend
+project.run	Open Codex in this project
+project.tools	Open PowerShell here
+project.tools	Check Git status
+project.tools	Show the current branch
+project.tools	How many files have changed?
+project.tools	Open the project folder
+document	Read this document
+document	Start reading
+document	Read the next page
+document	Go to page five
+document	Summarize this PDF
+document	Find the word machine learning
+document	Extract text from this image
+document	Merge these PDFs
+document	Read the full answer
+files.search	Find my resume
+files.search	Find all PDF files
+files.search	Find files larger than 500 MB
+files.search	Show files downloaded today
+files.search	Open the latest PDF
+files.results	Show more results
+files.results	Open the third one
+files.results	Open it
+folder.create	Create a folder called College Notes
+item.edit	Move this file to Desktop
+item.edit	Copy this file to Documents
+files.edit	Organize my Downloads folder
+files.edit	Extract this ZIP file
+files.edit	Undo the last file operation
+files.edit	Find duplicate files
+screen	What is on my screen?
+screen	Read this screen
+screen	Read the selected text
+screen	Explain this error
+screen	Explain the selected code
+screen	What application is currently open?
+capture	Take a screenshot
+capture	Read screen region
+application	Open Brave
+application	Open Chrome
+application	Open Notepad
+application	Launch VS Code
+application	Can you open my editor?
+application	Open Calculator
+application	Open Android Studio
+application	Open Task Manager
+application	Open PowerShell
+application	Open File Explorer
+application	Open my final year project
+application	Open VisionPath AI
+application	Open Spotify
+application	Open Notion
+application	Open WhatsApp
+application	Open Codex
+task.delete	Delete note 1234abcd
+chat.tools	New conversation
+chat.tools	Refresh models
+chat.tools	Unload model
+chat.tools	Regenerate
+chat.tools	Export chat
+chat.tools	Rename chat
+chat.tools	Attach files
+chat.tools	Remove attachment
+voice.tools	Find devices
+voice.tools	Test voice
+document.tools	Compare files
+document.tools	Split PDF
+document.tools	Export document
+files.tools	Approve folder
+files.tools	Approved folders
+files.tools	Recent files
+files.tools	Refresh files
+files.tools	Up one folder
+files.tools	Bulk rename
+workflow.tools	New routine
+workflow.tools	Add favorite
+workflow.tools	Register app
+workflow.tools	Approve script
+workflow.tools	Cancel routine
+workflow.tools	Routine preferences
+workflow.tools	Register project
+workflow.tools	Add memory
+screen.tools	Capture the current window
+screen.tools	Open my latest screenshot
+screen.tools	Read this screenshot
+file.create	Create a Python file
+file.write	Write Hello World inside it
+item.open	Open that folder
+clarify	Set brightness
+apps.refresh	Refresh application index
+desktop.type	Start dictation
+desktop.control	Click Save
+app.exit	Exit completely
+page.action	Copy last answer
+folder.batch	Create three folders named Images, Videos and Music
+folder.create	Make me a folder named College Projects on my Desktop
+folder.create	Can you create a folder in Desktop?
+folder.create	Create a new directory inside Desktop called College Projects
+folder.create	I need a folder on my Desktop
+folder.create	Could you please make a new folder named College Projects in Desktop?
+folder.create	Create a folder called College Projects under Desktop
+folder.create	Add a directory named College Projects in Desktop
+folder.create	Make me a folder named Receipts on my Downloads
+folder.create	Can you create a folder in Downloads?
+folder.create	Create a new directory inside Downloads called Receipts
+folder.create	I need a folder on my Downloads
+folder.create	Could you please make a new folder named Receipts in Downloads?
+folder.create	Create a folder called Receipts under Downloads
+folder.create	Add a directory named Receipts in Downloads
+folder.create	Make me a folder named Final Report on my Documents
+folder.create	Can you create a folder in Documents?
+folder.create	Create a new directory inside Documents called Final Report
+folder.create	I need a folder on my Documents
+folder.create	Could you please make a new folder named Final Report in Documents?
+folder.create	Create a folder called Final Report under Documents
+folder.create	Add a directory named Final Report in Documents
+folder.create	Make me a folder named Trip Photos on my Pictures
+folder.create	Can you create a folder in Pictures?
+folder.create	Create a new directory inside Pictures called Trip Photos
+folder.create	I need a folder on my Pictures
+folder.create	Could you please make a new folder named Trip Photos in Pictures?
+folder.create	Create a folder called Trip Photos under Pictures
+folder.create	Add a directory named Trip Photos in Pictures
+folder.create	Make me a folder named Lectures on my Videos
+folder.create	Can you create a folder in Videos?
+folder.create	Create a new directory inside Videos called Lectures
+folder.create	I need a folder on my Videos
+folder.create	Could you please make a new folder named Lectures in Videos?
+folder.create	Create a folder called Lectures under Videos
+folder.create	Add a directory named Lectures in Videos
+folder.create	Make me a folder named Practice on my Music
+folder.create	Can you create a folder in Music?
+folder.create	Create a new directory inside Music called Practice
+folder.create	I need a folder on my Music
+folder.create	Could you please make a new folder named Practice in Music?
+folder.create	Create a folder called Practice under Music
+folder.create	Add a directory named Practice in Music
+folder.create	Create a folder
+folder.create	Make a folder
+folder.create	Create a new directory
+folder.create	Can you create a folder?
+folder.create	Could you please make a new folder?
+folder.create	Make me a folder named Project
+folder.create	I want you to create a folder
+folder.create	Jarvis, create a new folder for me
+folder.create	Create a subfolder inside this folder
+file.create	Create a text file called College Projects in Desktop
+file.create	Make a new file in Desktop named List.txt
+file.create	Create a Word document named College Projects on Desktop
+file.create	Create a Python file called index.py inside Desktop
+file.create	Create an Excel spreadsheet in Desktop named Inventory
+file.create	Create a PDF called College Projects in Desktop containing Test data
+file.create	Create a Markdown file called Notes.md in Desktop
+file.create	Create a text file called Receipts in Downloads
+file.create	Make a new file in Downloads named List.txt
+file.create	Create a Word document named Receipts on Downloads
+file.create	Create a Python file called index.py inside Downloads
+file.create	Create an Excel spreadsheet in Downloads named Inventory
+file.create	Create a PDF called Receipts in Downloads containing Test data
+file.create	Create a Markdown file called Notes.md in Downloads
+file.create	Create a text file called Final Report in Documents
+file.create	Make a new file in Documents named List.txt
+file.create	Create a Word document named Final Report on Documents
+file.create	Create a Python file called index.py inside Documents
+file.create	Create an Excel spreadsheet in Documents named Inventory
+file.create	Create a PDF called Final Report in Documents containing Test data
+file.create	Create a Markdown file called Notes.md in Documents
+file.create	Create a text file called Trip Photos in Pictures
+file.create	Make a new file in Pictures named List.txt
+file.create	Create a Word document named Trip Photos on Pictures
+file.create	Create a Python file called index.py inside Pictures
+file.create	Create an Excel spreadsheet in Pictures named Inventory
+file.create	Create a PDF called Trip Photos in Pictures containing Test data
+file.create	Create a Markdown file called Notes.md in Pictures
+file.create	Create a text file called Lectures in Videos
+file.create	Make a new file in Videos named List.txt
+file.create	Create a Word document named Lectures on Videos
+file.create	Create a Python file called index.py inside Videos
+file.create	Create an Excel spreadsheet in Videos named Inventory
+file.create	Create a PDF called Lectures in Videos containing Test data
+file.create	Create a Markdown file called Notes.md in Videos
+file.create	Create a text file called Practice in Music
+file.create	Make a new file in Music named List.txt
+file.create	Create a Word document named Practice on Music
+file.create	Create a Python file called index.py inside Music
+file.create	Create an Excel spreadsheet in Music named Inventory
+file.create	Create a PDF called Practice in Music containing Test data
+file.create	Create a Markdown file called Notes.md in Music
+file.create	Create main.py inside it
+file.create	Create a file inside it called Notes
+file.create	Create a Word document
+file.create	Create an Excel sheet with columns Name, Register Number and Marks
+item.edit	Move that file to Desktop
+item.edit	Copy it into Desktop
+item.edit	Rename this folder to College Projects
+item.edit	Rename it to College Projects
+item.edit	Move that file to Downloads
+item.edit	Copy it into Downloads
+item.edit	Rename this folder to Receipts
+item.edit	Rename it to Receipts
+item.edit	Move that file to Documents
+item.edit	Copy it into Documents
+item.edit	Rename this folder to Final Report
+item.edit	Rename it to Final Report
+item.edit	Move that file to Pictures
+item.edit	Copy it into Pictures
+item.edit	Rename this folder to Trip Photos
+item.edit	Rename it to Trip Photos
+item.edit	Move that file to Videos
+item.edit	Copy it into Videos
+item.edit	Rename this folder to Lectures
+item.edit	Rename it to Lectures
+item.edit	Move that file to Music
+item.edit	Copy it into Music
+item.edit	Rename this folder to Practice
+item.edit	Rename it to Practice
+application	Could you please launch WhatsApp?
+application	I want to use WhatsApp
+application	Start WhatsApp
+application	Could you please launch Spotify?
+application	I want to use Spotify
+application	Start Spotify
+application	Open MATLAB
+application	Could you please launch MATLAB?
+application	I want to use MATLAB
+application	Start MATLAB
+application	Open Photoshop
+application	Could you please launch Photoshop?
+application	I want to use Photoshop
+application	Start Photoshop
+application	Could you please launch Android Studio?
+application	I want to use Android Studio
+application	Start Android Studio
+application	Open Microsoft Word
+application	Could you please launch Microsoft Word?
+application	I want to use Microsoft Word
+application	Start Microsoft Word
+application	Open Excel
+application	Could you please launch Excel?
+application	I want to use Excel
+application	Start Excel
+application	Open PowerPoint
+application	Could you please launch PowerPoint?
+application	I want to use PowerPoint
+application	Start PowerPoint
+application	Could you please launch Brave?
+application	I want to use Brave
+application	Start Brave
+application	Could you please launch Chrome?
+application	I want to use Chrome
+application	Start Chrome
+application	Could you please launch Notepad?
+application	I want to use Notepad
+application	Start Notepad
+application	Could you please launch Calculator?
+application	I want to use Calculator
+application	Start Calculator
+application	Open VS Code
+application	Could you please launch VS Code?
+application	I want to use VS Code
+application	Start VS Code
+application	Open GitHub Desktop
+application	Could you please launch GitHub Desktop?
+application	I want to use GitHub Desktop
+application	Start GitHub Desktop
+application	Open Telegram
+application	Could you please launch Telegram?
+application	I want to use Telegram
+application	Start Telegram
+application	Open Discord
+application	Could you please launch Discord?
+application	I want to use Discord
+application	Start Discord
+application	Open VLC
+application	Could you please launch VLC?
+application	I want to use VLC
+application	Start VLC
+application	Open FreeCAD
+application	Could you please launch FreeCAD?
+application	I want to use FreeCAD
+application	Start FreeCAD
+application	Could you please launch Notion?
+application	I want to use Notion
+application	Start Notion
+application	Could you please launch Codex?
+application	I want to use Codex
+application	Start Codex
+application	Open Paint
+application	Could you please launch Paint?
+application	I want to use Paint
+application	Start Paint
+application	Open OneNote
+application	Could you please launch OneNote?
+application	I want to use OneNote
+application	Start OneNote
+application	Open Firefox
+application	Could you please launch Firefox?
+application	I want to use Firefox
+application	Start Firefox
+application	Open Windows Terminal
+application	Could you please launch Windows Terminal?
+application	I want to use Windows Terminal
+application	Start Windows Terminal
+web.search	Search Google for Malayalam songs
+web.search	Search GitHub for Malayalam songs
+web.search	Search YouTube for Python tutorials
+web.search	Search Google for Python tutorials
+web.search	Search GitHub for Python tutorials
+web.search	Search YouTube for AI internships
+web.search	Search GitHub for AI internships
+web.search	Search YouTube for Qwen examples
+web.search	Search Google for Qwen examples
+web.search	Search GitHub for Qwen examples
+web.search	Search YouTube for Qt documentation
+web.search	Search Google for Qt documentation
+web.search	Search GitHub for Qt documentation
+web.search	Search YouTube for FastAPI routing
+web.search	Search Google for FastAPI routing
+web.search	Search GitHub for FastAPI routing
+web.search	Search YouTube for Indian classical music
+web.search	Search Google for Indian classical music
+web.search	Search GitHub for Indian classical music
+web.search	Search YouTube for Windows accessibility
+web.search	Search Google for Windows accessibility
+web.search	Search GitHub for Windows accessibility
+web.search	Search YouTube for Flutter widgets
+web.search	Search Google for Flutter widgets
+web.search	Search GitHub for Flutter widgets
+web.search	Search YouTube for college project ideas
+web.search	Search Google for college project ideas
+web.search	Search GitHub for college project ideas
+volume.set	Set volume to 10 percent
+volume.set	Set volume to 20 percent
+volume.set	Set volume to 35 percent
+volume.set	Set volume to 50 percent
+volume.set	Set volume to 65 percent
+volume.set	Set volume to 75 percent
+volume.set	Set volume to 90 percent
+brightness	Set brightness to 10%
+brightness	Set brightness to 20%
+brightness	Set brightness to 35%
+brightness	Set brightness to 50%
+brightness	Set brightness to 65%
+brightness	Set brightness to 75%
+brightness	Set brightness to 90%
+desktop.type	Write what I say
+desktop.type	Start typing
+desktop.type	Stop typing
+desktop.type	Stop dictation
+desktop.type	Type this
+desktop.type	Write Hello World
+desktop.type	Type my name is Jees Jose
+desktop.control	Select all
+desktop.control	Press Escape
+desktop.control	Click the Next button
+desktop.control	Open the File menu
+desktop.control	Copy this
+desktop.control	Paste here
+desktop.control	Undo
+desktop.control	Redo
+desktop.control	Scroll to the top
+desktop.control	Scroll to the bottom
+desktop.control	Zoom in
+desktop.control	Zoom out
+desktop.control	Save this document
+desktop.control	Press Tab
+desktop.control	Press Enter
+desktop.control	Click the search box
+system	Is my laptop charging?
+system	How long has my laptop been running?
+system	Which application is consuming the most memory?
+system	How much storage is remaining?
+clarify	Open
+clarify	Search YouTube
+clarify	Set volume
+clarify	Search for
+item.open	Open that file
+item.open	Open it in Notepad
+item.open	Open the folder I just created
+item.open	Open Downloads
+item.open	Open Desktop
+item.open	Open my pictures
+item.open	Open music
+item.open	Open videos
+page.action	customize dashboard
+page.action	read last answer
+page.action	open containing folder
+page.action	choose screenshot folder
+page.action	create zip
+page.action	open a document
+page.action	next document
+page.action	read aloud
+page.action	summarize document
+page.action	load selected note
+page.action	export notes
+page.action	toggle pin
+page.action	new task
+page.action	edit selected task
+page.action	edit routine
+page.action	copy favorite link
+page.action	copy project output
+page.action	edit memory
+page.action	refresh memories
+page.action	preview qr
+page.action	save qr code
+page.action	record lap
+page.action	open help
+page.action	open troubleshooting
+page.action	show licenses
+page.action	open data and logs
+page.action	show confusion matrix
+page.action	open microphone permissions
+page.action	analyze resource sample
+system	System check
+document.draft	Write an internship request letter and save it on Desktop
+document.draft	Create a Word document containing my self introduction
+document.draft	Draft a leave application in Documents
+voice.tools	Change your speaking speed
+voice.tools	Speak faster
+voice.tools	Speak slower
